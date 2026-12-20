@@ -18,6 +18,12 @@ Pods/
 .cache/
 Thumbs.db
 .DS_Store
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.tox/
 /Assets/FFMPEG/FFMPEG ESSENTIALS
 /Assets/FFMPEG/FFMPEG ESSENTIALS.7z
 # <<< vaultly managed <<<
